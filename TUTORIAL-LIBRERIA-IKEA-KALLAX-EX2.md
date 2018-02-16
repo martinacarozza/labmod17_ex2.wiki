@@ -18,6 +18,7 @@ Ripeto il procedimento dalla parte opposta del pezzo in modo tale che i due fori
 Seleziono una volta create le due facce ottagonali da entrambe le parti e le cancello, dopodichè seleziono i lati dei due ottagoni, applico crease 1.0 e col comando bridge creo la connessione fra i due fori.
 ![](https://github.com/martinacarozza/labmod17_ex2/blob/master/img/tutorial/spalla/spalla%203%20turbo.png)
 Infine inserisco dei loop di contenimento accanto ai loop che hanno generato il foro in modo da contenere la loro estesione nella topologia al momento dell'applicazione del turbo.
+Nel caso in cui ci siano due o più pezzi uguali li creo con shift+trascino e creo delle iterazioni, in modo tale che se ne modifico uno posso modificare anche gli altri.
 Questo è il risultato applicando il turbosmooth a 3 iterazioni.
 
 
