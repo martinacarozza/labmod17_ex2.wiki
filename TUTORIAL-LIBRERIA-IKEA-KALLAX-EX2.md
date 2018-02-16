@@ -50,10 +50,9 @@ PIANI INTERNI
 
 COMPONENTE ACCESSORIO PEZZO 1
 ![](https://github.com/martinacarozza/labmod17_ex2/blob/master/img/tutorial/divisorio%20pezzo%201/Cattura%2014.1%20inizio%20modellazione%20divisorio.PNG)
+![](https://github.com/martinacarozza/labmod17_ex2/blob/master/img/tutorial/divisorio%20pezzo%201/Cattura15.PNG)
 ![](https://github.com/martinacarozza/labmod17_ex2/blob/master/img/tutorial/divisorio%20pezzo%201/Cattura12%20divisorio.PNG)
 ![](https://github.com/martinacarozza/labmod17_ex2/blob/master/img/tutorial/divisorio%20pezzo%201/Cattura13.PNG)
-![](https://github.com/martinacarozza/labmod17_ex2/blob/master/img/tutorial/divisorio%20pezzo%201/Cattura13.PNG)
-![](https://github.com/martinacarozza/labmod17_ex2/blob/master/img/tutorial/divisorio%20pezzo%201/Cattura15.PNG)
 ![](https://github.com/martinacarozza/labmod17_ex2/blob/master/img/tutorial/divisorio%20pezzo%201/Cattura16.PNG)
 
 
